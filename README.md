@@ -54,21 +54,13 @@
 
 </div>
 
-## GitHub stats🐍
-
-<div align="center">
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=amitdevx&theme=tokyonight)
-
-</div>
-
----
+## GitLab stats🐍
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amitdevx/amitdevx/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amitdevx/amitdevx/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/amitdevx/amitdevx/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitlab.com/amitdevx/amitdevx/-/raw/output/dist/gitlab-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://gitlab.com/amitdevx/amitdevx/-/raw/output/dist/gitlab-snake.svg" />
+    <img alt="gitlab-snake" src="https://gitlab.com/amitdevx/amitdevx/-/raw/output/dist/gitlab-snake.svg" />
   </picture>
 </div>
 

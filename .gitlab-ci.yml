@@ -1,0 +1,22 @@
+stages:
+  - generate
+
+generate_snake:
+  stage: generate
+  image: node:20
+  script:
+    - mkdir -p dist
+    # Run the generator
+    - npx -y @platane/snk --gitlab_user_name amitdevx --outputs dist/gitlab-snake.svg dist/gitlab-snake-dark.svg?palette=github-dark
+    # Push to output branch
+    - git config --global user.email "bot@gitlab.com"
+    - git config --global user.name "GitLab Bot"
+    - git fetch origin output || true
+    - git checkout -B output
+    - git add dist/gitlab-snake.svg dist/gitlab-snake-dark.svg
+    - git commit -m "Update snake animations" || exit 0
+    - git remote set-url origin "https://oauth2:${GITLAB_TOKEN}@gitlab.com/amitdevx/amitdevx.git"
+    - git push -f origin output
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule"
+    - if: $CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH == "main"
