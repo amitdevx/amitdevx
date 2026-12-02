@@ -1,27 +1,32 @@
 <div align="center">
   <img src="./docs/banner.gif" width="100%" alt="Banner Animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Ubuntu&amp;weight=700&amp;size=40&amp;duration=3000&amp;pause=1000&amp;color=E6F7E0&amp;center=true&amp;vCenter=true&amp;width=500&amp;height=62&amp;lines=Amit+Divekar%3Bamitdevx" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?font=Ubuntu&amp;weight=700&amp;size=40&amp;duration=3000&amp;pause=1000&amp;color=216E39&amp;center=true&amp;vCenter=true&amp;width=500&amp;height=62&amp;lines=Amit+Divekar%3Bamitdevx" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Ubuntu&amp;weight=700&amp;size=40&amp;duration=3000&amp;pause=1000&amp;color=216E39&amp;center=true&amp;vCenter=true&amp;width=500&amp;height=62&amp;lines=Amit+Divekar%3Bamitdevx" width="500" alt="Amit Divekar | amitdevx" />
+  </picture>
+  <p>
+    <img src="https://img.shields.io/badge/Pronouns-he%2Fhim-238636?style=flat&amp;labelColor=24292f" height="20" alt="Pronouns: he/him" />
+    <a href="https://github.com/amitdevx?tab=followers"><img src="https://img.shields.io/github/followers/amitdevx?label=Followers&amp;logo=github&amp;style=flat&amp;labelColor=24292f&amp;color=238636" height="20" alt="GitHub followers" /></a>
+    <a href="https://github.com/amitdevx?tab=following"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Famitdevx&amp;query=%24.following&amp;label=Following&amp;logo=github&amp;style=flat&amp;labelColor=24292f&amp;color=238636" height="20" alt="GitHub following" /></a>
+    <img src="https://komarev.com/ghpvc/?username=amitdevx&amp;label=Profile+Views&amp;color=238636&amp;style=flat" height="20" alt="Profile Views (page hits)" />
+  </p>
+  <p><strong>Exploring AI-powered features and DevOps practices to ship reliable software.</strong></p>
 </div>
-<br>
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Ubuntu&weight=700&size=40&pause=1000&color=E6F7E0&background=4230FF00&center=true&width=500&height=75&lines=Amit+Divekar;amitdevx" alt="Amit Divekar" />
-
-
-<img src="https://img.shields.io/badge/Pronouns-he%2Fhim-0077B5?style=flat" alt="he/him" valign="middle" /> <img src="https://img.shields.io/github/followers/amitdevx?label=Followers&logo=github&style=flat&color=0077B5" alt="Followers" valign="middle" /> 
-<img src="https://img.shields.io/badge/Following-4-0077B5?style=flat&logo=github" alt="Following" valign="middle" /> <img src="https://komarev.com/ghpvc/?username=amitdevx&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" valign="middle" />
- 
- **exploring AI-powered features and DevOps practices to ship reliable software.**
-</div>
-
-<br clear="all"/>
-
 
 ## Tech Stack
 
-<div align="left">
-  <div align="center">
-  <img align="right" src="./docs/ghost.gif" width="200" alt="Ghost Animation" />
-</div>
-  
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./docs/tech-stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./docs/tech-stack-light.svg" />
+    <img src="./docs/tech-stack-light.svg" width="78%" alt="Languages: Python, TypeScript, JavaScript, HTML5, CSS3 | Frameworks &amp; Libraries: Pandas, NumPy, Next.js, React, Flask, Node.js, Tailwind CSS | DevOps, CI/CD &amp; Cloud: Google Cloud, Git, AWS, Vercel, Docker, GitHub Actions, Linux | Databases: PostgreSQL, SQL, MongoDB" />
+  </picture><img src="./docs/ghost.gif" width="18%" alt="Ghost Animation" />
+</p>
+
+<details>
+  <summary>Full tech stack</summary>
+
 ### Languages
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -52,33 +57,26 @@
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 
-</div>
+</details>
 
-## GitLab stats🐍
+## GitHub stats🐍
 
-<div align="center">
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://gitlab.com/amitdevx/amitdevx/-/raw/output/dist/gitlab-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://gitlab.com/amitdevx/amitdevx/-/raw/output/dist/gitlab-snake.svg" />
-    <img alt="gitlab-snake" src="https://gitlab.com/amitdevx/amitdevx/-/raw/output/dist/gitlab-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=amitdevx&amp;hide_border=true&amp;card_width=640&amp;card_height=175&amp;disable_animations=false&amp;theme=dark&amp;background=00000000&amp;ring=3FB950&amp;fire=3FB950&amp;currStreakLabel=3FB950&amp;stroke=30363D&amp;sideNums=E6EDF3&amp;currStreakNum=E6EDF3&amp;sideLabels=8B949E&amp;dates=8B949E" />
+    <img src="https://streak-stats.demolab.com/?user=amitdevx&amp;hide_border=true&amp;card_width=640&amp;card_height=175&amp;disable_animations=false&amp;theme=default&amp;background=00000000&amp;ring=1A7F37&amp;fire=1A7F37&amp;currStreakLabel=1A7F37&amp;stroke=D1D9E0&amp;sideNums=1F2328&amp;currStreakNum=1F2328&amp;sideLabels=59636E&amp;dates=59636E" width="100%" alt="GitHub Streak: total contributions, current streak and longest streak" />
   </picture>
-</div>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amitdevx/amitdevx/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amitdevx/amitdevx/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/amitdevx/amitdevx/output/github-snake.svg" width="100%" alt="github-snake: animated GitHub contribution graph" />
+  </picture>
+</p>
 
 ## Get in Touch
-  
-<div align="center">
 
-<a href="https://amitdevx.tech">
-  <img src="https://img.shields.io/badge/Website-000000?style=flat&logo=google-chrome&logoColor=00FF00" />
-</a>
-<a href="https://www.linkedin.com/in/divekar-amit/">
-  <img src="https://img.shields.io/badge/LinkedIn-000000?style=flat&logo=linkedin&logoColor=00FF00" />
-</a>
-<a href="https://www.instagram.com/amitdevx">
-  <img src="https://img.shields.io/badge/Instagram-000000?style=flat&logo=instagram&logoColor=00FF00" />
-</a>
-<a href="mailto:amitdivekar289@gmail.com">
-  <img src="https://img.shields.io/badge/Email-000000?style=flat&logo=gmail&logoColor=00FF00" />
-</a>
-
-</div>
+<p align="center">
+  <a href="https://amitdevx.tech">Website</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/divekar-amit/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/amitdevx">Instagram</a> &nbsp;·&nbsp; <a href="mailto:amitdivekar289@gmail.com">Email</a>
+</p>

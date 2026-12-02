@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="128" viewBox="0 0 540 128" role="img" aria-labelledby="title desc">
+<title id="title">Rotating tech stack</title>
+<desc id="desc">Languages: Python, TypeScript, JavaScript, HTML5, CSS3; Frameworks &amp; Libraries: Pandas, NumPy, Next.js, React, Flask, Node.js, Tailwind CSS; DevOps, CI/CD &amp; Cloud: Google Cloud, Git, AWS, Vercel, Docker, GitHub Actions, Linux; Databases: PostgreSQL, SQL, MongoDB</desc>
+<style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
+    .panel { opacity: 0; animation: cycle 20s infinite both; }
+    .p0 { opacity: 1; animation-delay: 0s; }
+    .p1 { animation-delay: -15s; }
+    .p2 { animation-delay: -10s; }
+    .p3 { animation-delay: -5s; }
+    @keyframes cycle {
+      0%, 21% { opacity: 1; transform: translateY(0); }
+      24%, 96% { opacity: 0; }
+      24% { transform: translateY(-5px); }
+      96% { transform: translateY(5px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .panel { animation: none; opacity: 0; }
+      .p0 { opacity: 1; }
+    }
+  </style>
+<g class="panel p0">
+<text x="8" y="24" font-size="20" font-weight="600" fill="#e6edf3">Languages</text>
+<text x="532" y="23" text-anchor="end" font-size="12" fill="#8b949e">01 / 04</text>
+<rect x="8" y="119" width="11" height="3" rx="1.5" fill="#3fb950"/>
+<rect x="23" y="119" width="11" height="3" rx="1.5" fill="#30363d"/>
+<rect x="38" y="119" width="11" height="3" rx="1.5" fill="#30363d"/>
+<rect x="53" y="119" width="11" height="3" rx="1.5" fill="#30363d"/>
+<rect x="8" y="36" width="91" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="20" cy="50" r="4" fill="#3776AB" stroke="#8b949e" stroke-width="0.45"/>
+<text x="31" y="55.5" font-size="16" font-weight="500" fill="#e6edf3">Python</text>
+<rect x="106" y="36" width="119" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="118" cy="50" r="4" fill="#3178C6" stroke="#8b949e" stroke-width="0.45"/>
+<text x="129" y="55.5" font-size="16" font-weight="500" fill="#e6edf3">TypeScript</text>
+<rect x="232" y="36" width="116" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="244" cy="50" r="4" fill="#F7DF1E" stroke="#8b949e" stroke-width="0.45"/>
+<text x="255" y="55.5" font-size="16" font-weight="500" fill="#e6edf3">JavaScript</text>
+<rect x="355" y="36" width="91" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="367" cy="50" r="4" fill="#E34F26" stroke="#8b949e" stroke-width="0.45"/>
+<text x="378" y="55.5" font-size="16" font-weight="500" fill="#e6edf3">HTML5</text>
+<rect x="453" y="36" width="78" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="465" cy="50" r="4" fill="#1572B6" stroke="#8b949e" stroke-width="0.45"/>
+<text x="476" y="55.5" font-size="16" font-weight="500" fill="#e6edf3">CSS3</text>
+</g>
+<g class="panel p1">
+<text x="8" y="24" font-size="20" font-weight="600" fill="#e6edf3">Frameworks &amp; Libraries</text>
+<text x="532" y="23" text-anchor="end" font-size="12" fill="#8b949e">02 / 04</text>
+<rect x="8" y="119" width="11" height="3" rx="1.5" fill="#30363d"/>
+<rect x="23" y="119" width="11" height="3" rx="1.5" fill="#3fb950"/>
+<rect x="38" y="119" width="11" height="3" rx="1.5" fill="#30363d"/>
+<rect x="53" y="119" width="11" height="3" rx="1.5" fill="#30363d"/>
+<rect x="8" y="36" width="93" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="20" cy="50" r="4" fill="#150458" stroke="#8b949e" stroke-width="0.45"/>
+<text x="31" y="55.5" font-size="16" font-weight="500" fill="#e6edf3">Pandas</text>
+<rect x="108" y="36" width="93" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="120" cy="50" r="4" fill="#013243" stroke="#8b949e" stroke-width="0.45"/>
+<text x="131" y="55.5" font-size="16" font-weight="500" fill="#e6edf3">NumPy</text>
+<rect x="208" y="36" width="91" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="220" cy="50" r="4" fill="#b1bac4" stroke="#8b949e" stroke-width="0.45"/>
+<text x="231" y="55.5" font-size="16" font-weight="500" fill="#e6edf3">Next.js</text>
+<rect x="306" y="36" width="81" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="318" cy="50" r="4" fill="#61DAFB" stroke="#8b949e" stroke-width="0.45"/>
+<text x="329" y="55.5" font-size="16" font-weight="500" fill="#e6edf3">React</text>
+<rect x="394" y="36" width="77" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="406" cy="50" r="4" fill="#b1bac4" stroke="#8b949e" stroke-width="0.45"/>
+<text x="417" y="55.5" font-size="16" font-weight="500" fill="#e6edf3">Flask</text>
+<rect x="8" y="71" width="96" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="20" cy="85" r="4" fill="#339933" stroke="#8b949e" stroke-width="0.45"/>
+<text x="31" y="90.5" font-size="16" font-weight="500" fill="#e6edf3">Node.js</text>
+<rect x="111" y="71" width="136" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="123" cy="85" r="4" fill="#38B2AC" stroke="#8b949e" stroke-width="0.45"/>
+<text x="134" y="90.5" font-size="16" font-weight="500" fill="#e6edf3">Tailwind CSS</text>
+</g>
+<g class="panel p2">
+<text x="8" y="24" font-size="20" font-weight="600" fill="#e6edf3">DevOps, CI/CD &amp; Cloud</text>
+<text x="532" y="23" text-anchor="end" font-size="12" fill="#8b949e">03 / 04</text>
+<rect x="8" y="119" width="11" height="3" rx="1.5" fill="#30363d"/>
+<rect x="23" y="119" width="11" height="3" rx="1.5" fill="#30363d"/>
+<rect x="38" y="119" width="11" height="3" rx="1.5" fill="#3fb950"/>
+<rect x="53" y="119" width="11" height="3" rx="1.5" fill="#30363d"/>
+<rect x="8" y="36" width="143" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="20" cy="50" r="4" fill="#4285F4" stroke="#8b949e" stroke-width="0.45"/>
+<text x="31" y="55.5" font-size="16" font-weight="500" fill="#e6edf3">Google Cloud</text>
+<rect x="158" y="36" width="59" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="170" cy="50" r="4" fill="#F05032" stroke="#8b949e" stroke-width="0.45"/>
+<text x="181" y="55.5" font-size="16" font-weight="500" fill="#e6edf3">Git</text>
+<rect x="224" y="36" width="72" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="236" cy="50" r="4" fill="#232F3E" stroke="#8b949e" stroke-width="0.45"/>
+<text x="247" y="55.5" font-size="16" font-weight="500" fill="#e6edf3">AWS</text>
+<rect x="303" y="36" width="85" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="315" cy="50" r="4" fill="#b1bac4" stroke="#8b949e" stroke-width="0.45"/>
+<text x="326" y="55.5" font-size="16" font-weight="500" fill="#e6edf3">Vercel</text>
+<rect x="395" y="36" width="92" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="407" cy="50" r="4" fill="#2496ED" stroke="#8b949e" stroke-width="0.45"/>
+<text x="418" y="55.5" font-size="16" font-weight="500" fill="#e6edf3">Docker</text>
+<rect x="8" y="71" width="155" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="20" cy="85" r="4" fill="#2088FF" stroke="#8b949e" stroke-width="0.45"/>
+<text x="31" y="90.5" font-size="16" font-weight="500" fill="#e6edf3">GitHub Actions</text>
+<rect x="170" y="71" width="79" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="182" cy="85" r="4" fill="#FCC624" stroke="#8b949e" stroke-width="0.45"/>
+<text x="193" y="90.5" font-size="16" font-weight="500" fill="#e6edf3">Linux</text>
+</g>
+<g class="panel p3">
+<text x="8" y="24" font-size="20" font-weight="600" fill="#e6edf3">Databases</text>
+<text x="532" y="23" text-anchor="end" font-size="12" fill="#8b949e">04 / 04</text>
+<rect x="8" y="119" width="11" height="3" rx="1.5" fill="#30363d"/>
+<rect x="23" y="119" width="11" height="3" rx="1.5" fill="#30363d"/>
+<rect x="38" y="119" width="11" height="3" rx="1.5" fill="#30363d"/>
+<rect x="53" y="119" width="11" height="3" rx="1.5" fill="#3fb950"/>
+<rect x="8" y="36" width="127" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="20" cy="50" r="4" fill="#336791" stroke="#8b949e" stroke-width="0.45"/>
+<text x="31" y="55.5" font-size="16" font-weight="500" fill="#e6edf3">PostgreSQL</text>
+<rect x="142" y="36" width="68" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="154" cy="50" r="4" fill="#4479A1" stroke="#8b949e" stroke-width="0.45"/>
+<text x="165" y="55.5" font-size="16" font-weight="500" fill="#e6edf3">SQL</text>
+<rect x="217" y="36" width="113" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+<circle cx="229" cy="50" r="4" fill="#47A248" stroke="#8b949e" stroke-width="0.45"/>
+<text x="240" y="55.5" font-size="16" font-weight="500" fill="#e6edf3">MongoDB</text>
+</g>
+</svg>
