@@ -79,5 +79,5 @@
 ## Get in Touch
 
 <p align="center">
-  <a href="https://amitdevx.tech">Website</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/divekar-amit/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/amitdevx">Instagram</a> &nbsp;·&nbsp; <a href="mailto:amitdivekar289@gmail.com">Email</a>
+  <a href="https://amitdevx.me">Website</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/divekar-amit/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/amitdevx">Instagram</a> &nbsp;·&nbsp; <a href="mailto:amitdivekar289@gmail.com">Email</a>
 </p>
