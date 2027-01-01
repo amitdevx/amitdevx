@@ -11,7 +11,8 @@
     <a href="https://github.com/amitdevx?tab=following"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Famitdevx&amp;query=%24.following&amp;label=Following&amp;logo=github&amp;style=flat&amp;labelColor=24292f&amp;color=238636" height="20" alt="GitHub following" /></a>
     <img src="https://komarev.com/ghpvc/?username=amitdevx&amp;label=Profile+Views&amp;color=238636&amp;style=flat" height="20" alt="Profile Views (page hits)" />
   </p>
-  <p><strong>Exploring AI-powered features and DevOps practices to ship reliable software.</strong></p>
+  <p><strong>Open-source Developer | Full-stack &amp; Cloud Engineering</strong></p>
+  <p>Exploring AI-powered features and DevOps practices to ship reliable software.</p>
 </div>
 
 ## Tech Stack
